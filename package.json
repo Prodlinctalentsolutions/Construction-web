@@ -1,0 +1,23 @@
+{
+  "name": "buildtalent-recruitment-website",
+  "version": "1.0.0",
+  "description": "Professional construction recruitment agency website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "dev": "npx http-server -p 8080",
+    "build": "echo 'Static site - no build required'"
+  },
+  "keywords": [
+    "construction",
+    "recruitment",
+    "agency",
+    "website"
+  ],
+  "author": "BuildTalent Recruitment",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {}
+}
