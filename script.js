@@ -339,4 +339,4 @@ revealElements.forEach(el => {
     revealObserver.observe(el);
 });
 
-console.log('BuildPro Recruitment website loaded successfully!');
+console.log('Prodlinc Talent Solutions website loaded successfully!');
